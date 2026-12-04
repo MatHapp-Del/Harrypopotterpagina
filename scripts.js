@@ -78,7 +78,7 @@ function actualizarFecha() {
     const fecha = ahora.toLocaleDateString("es-ES");
     const hora = ahora.toLocaleTimeString("es-ES");
 
-    document.querySelector("header time").textContent = fecha + " - " + hora;
+    document.querySelector("footer time").textContent = fecha + " - " + hora;
 
 }
 
