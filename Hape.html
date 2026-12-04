@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>El mundo de Harry Potter</title>
+<link rel="stylesheet" href="magia.css">
+</head>
+
+<body>
+
+<header>
+
+<time></time>
+
+<h1>El mundo de Harry Potter</h1>
+
+<button type="button" onclick="cambiarModo()">Knox</button>
+
+<nav>
+<ul>
+<li><a href="#escuelas">Escuelas mágicas</a></li>
+<li><a href="#lugares">Lugares mágicos</a></li>
+<li><a href="#criaturas">Criaturas mágicas</a></li>
+<li><a href="#contacto">Contacto</a></li>
+<li><a href="#lista">Mi lista</a></li>
+<li><a href="#hechizos">Hechizos</a></li>
+<li><a href="#datos">Datos</a></li>
+</ul>
+</nav>
+
+</header>
+
+<main>
+
+<section id="escuelas">
+
+<h2>Escuelas mágicas</h2>
+
+<p>
+En distintas partes del mundo existen instituciones dedicadas a enseñar magia.
+Cada una tiene sus propias tradiciones y formas de educación.
+</p>
+
+<article>
+<h3>Hogwarts - Inglaterra</h3>
+
+<p>
+El Colegio Hogwarts de Magia y Hechicería es un antiguo castillo-escuela de Escocia.
+Sus estudiantes se organizan en cuatro casas: Gryffindor, Hufflepuff, Ravenclaw y Slytherin.
+Allí aprenden asignaturas como Pociones, Encantamientos, Transformaciones y Defensa Contra las Artes Oscuras.
+</p>
+</article>
+
+<article>
+<h3>Ilvermorny - Estados Unidos</h3>
+
+<p>
+La Escuela de Magia y Hechicería Ilvermorny se encuentra en el monte Greylock, en Massachusetts.
+Sus cuatro casas son Serpiente Cornuda, Wampus, Ave del Trueno y Pukwudgie.
+Recibe estudiantes de distintas regiones de Norteamérica.
+</p>
+</article>
+
+<article>
+<h3>Academia de Magia Beauxbatons - Francia</h3>
+
+<p>
+Beauxbatons es una prestigiosa academia mágica situada en los Pirineos.
+Es conocida por su elegancia y sus tradiciones.
+Su alumnado procede principalmente de Francia y también de otros países de Europa occidental.
+</p>
+</article>
+
+<article>
+<h3>Castelobruxo - Brasil</h3>
+
+<p>
+Castelobruxo es una escuela de magia ubicada en Brasil, en las profundidades de la selva amazónica.
+Es una de las principales instituciones mágicas de Sudamérica y acepta estudiantes de toda la región.
+</p>
+</article>
+
+<div class="feedback">
+<p>¿Te resultó útil o interesante?</p>
+<button type="button" onclick="sumarSi(this)">Sí</button>
+<span>0</span>
+<button type="button" onclick="sumarNo(this)">No</button>
+<span>0</span>
+</div>
+
+</section>
+
+
+<section id="lugares">
+
+<h2>Lugares mágicos</h2>
+
+<input type="search" id="buscar" placeholder="Buscar un lugar...">
+<p id="sinResultados" hidden>Sin resultados</p>
+
+<article>
+<h3>1. Callejón Diagon - Inglaterra</h3>
+<p>
+Es una calle comercial escondida en Londres, donde las brujas y los magos pueden comprar
+varitas, libros, ingredientes para pociones, túnicas y otros artículos mágicos.
+</p>
+</article>
+
+<article>
+<h3>2. Hogsmeade - Inglaterra</h3>
+<p>
+Es un pueblo mágico cercano a Hogwarts y conocido por ser uno de los pocos asentamientos
+habitados exclusivamente por magos. Cuenta con tiendas, tabernas y lugares muy visitados por los estudiantes.
+</p>
+</article>
+
+<article>
+<h3>3. Ministerio de Magia - Inglaterra</h3>
+<p>
+Es la institución que gobierna y regula la comunidad mágica británica.
+Desde su sede en Londres se administran leyes, departamentos y asuntos relacionados con el mundo mágico.
+</p>
+</article>
+
+<article>
+<h3>4. Andén 9¾ - Inglaterra</h3>
+<p>
+Es un andén secreto de la estación King's Cross de Londres.
+Desde allí parte el Expreso de Hogwarts, que transporta a los estudiantes hasta la escuela al comienzo del curso.
+</p>
+</article>
+
+<article>
+<h3>5. Ilvermorny - Estados Unidos</h3>
+<p>
+Además de ser una escuela, Ilvermorny es un importante lugar de la comunidad mágica norteamericana.
+Está oculta en el monte Greylock y protegida de la mirada de los no mágicos.
+</p>
+</article>
+
+<article>
+<h3>6. Sede de MACUSA - Estados Unidos</h3>
+<p>
+MACUSA es el Congreso Mágico de los Estados Unidos de América.
+Su sede se encuentra oculta dentro del edificio Woolworth, en Nueva York,
+y funciona como centro de gobierno mágico del país.
+</p>
+</article>
+
+<article>
+<h3>7. Academia de Magia Beauxbatons - Francia</h3>
+<p>
+Este gran palacio situado en los Pirineos es el hogar de una de las academias mágicas
+más reconocidas de Europa. Su arquitectura y sus jardines forman parte de su identidad.
+</p>
+</article>
+
+<article>
+<h3>8. Place Cachée - Francia</h3>
+<p>
+Es una zona mágica de París vinculada a la comunidad de magos francesa.
+Allí se encuentran comercios y espacios destinados a quienes conocen la existencia del mundo mágico.
+</p>
+</article>
+
+<article>
+<h3>9. Azkaban - Mar del Norte</h3>
+<p>
+Es una prisión mágica ubicada en una isla del mar del Norte.
+Durante mucho tiempo fue utilizada para encerrar a magos condenados por delitos graves
+y estuvo asociada a la presencia de dementores.
+</p>
+</article>
+
+<article>
+<h3>10. Gringotts - Inglaterra</h3>
+<p>
+Es el banco de la comunidad mágica británica y está administrado por duendes.
+Se encuentra en el Callejón Diagon y guarda el dinero y los objetos valiosos de sus clientes
+en cámaras protegidas.
+</p>
+</article>
+
+<div class="feedback">
+<p>¿Te resultó útil o interesante?</p>
+<button type="button" onclick="sumarSi(this)">Sí</button>
+<span>0</span>
+<button type="button" onclick="sumarNo(this)">No</button>
+<span>0</span>
+</div>
+
+</section>
+
+
+<section id="criaturas">
+
+<h2>Criaturas mágicas</h2>
+
+<p>
+El mundo mágico está habitado por numerosas criaturas: algunas son inteligentes y pueden convivir
+con los magos, mientras que otras son salvajes y requieren conocimientos y cuidados especiales.
+Sus habilidades, comportamientos y aspectos son muy variados.
+</p>
+
+<article>
+<h3>1. Colacuerno Húngaro</h3>
+<p>
+Es una especie de dragón conocida por su gran peligrosidad.
+Tiene escamas oscuras, cuernos puntiagudos y una cola larga con espinas.
+Puede lanzar fuego a gran distancia y fue una de las pruebas del Torneo de los Tres Magos.
+</p>
+</article>
+
+<article>
+<h3>2. Ironbelly Ucraniano</h3>
+<p>
+También llamado Colacuerno Ucraniano o Ironbelly Ucraniano, es una de las razas de dragón
+más grandes y pesadas conocidas. Tiene escamas metálicas de tono grisáceo y garras muy fuertes.
+Un ejemplar custodiaba las cámaras de alta seguridad de Gringotts.
+</p>
+</article>
+
+<article>
+<h3>3. Galés Verde</h3>
+<p>
+El Galés Verde es una especie de dragón originaria de Gales.
+Su cuerpo está cubierto de escamas verdes y suele habitar zonas montañosas.
+Aunque es un dragón peligroso, es conocido por atacar principalmente cuando es provocado.
+</p>
+</article>
+
+<article>
+<h3>4. Hipogrifo</h3>
+<p>
+Es una criatura que combina características de caballo y águila:
+tiene cuerpo, patas traseras y cola de caballo, junto con alas, patas delanteras y cabeza de águila.
+Exige respeto; antes de acercarse, hay que hacer una reverencia y esperar su respuesta.
+</p>
+</article>
+
+<article>
+<h3>5. Fénix</h3>
+<p>
+Es un ave mágica de plumaje rojizo y dorado.
+Puede renacer de sus propias cenizas, sus lágrimas tienen propiedades curativas
+y sus plumas pueden servir como núcleo de varitas.
+</p>
+</article>
+
+<article>
+<h3>6. Thestral</h3>
+<p>
+Es un caballo alado de aspecto esquelético, con piel oscura y grandes alas parecidas a las de un murciélago.
+Solo pueden verlo quienes han presenciado la muerte y han comprendido su significado.
+</p>
+</article>
+
+<article>
+<h3>7. Escarbato</h3>
+<p>
+Es una criatura pequeña, de aspecto parecido al de un topo,
+que siente una gran atracción por los objetos brillantes.
+Tiene una bolsa en el vientre capaz de guardar muchos objetos,
+por lo que suele causar problemas en lugares llenos de tesoros.
+</p>
+</article>
+
+<article>
+<h3>8. Bowtruckle</h3>
+<p>
+Es una pequeña criatura que parece estar hecha de ramitas, hojas y corteza.
+Vive normalmente en los árboles y los protege.
+Aunque suele ser tímida, puede defenderse si alguien amenaza su hogar.
+</p>
+</article>
+
+<div class="feedback">
+<p>¿Te resultó útil o interesante?</p>
+<button type="button" onclick="sumarSi(this)">Sí</button>
+<span>0</span>
+<button type="button" onclick="sumarNo(this)">No</button>
+<span>0</span>
+</div>
+
+</section>
+
+
+<section id="contacto">
+
+<h2>Contacto</h2>
+
+<form id="formulario" novalidate>
+<p><label>Nombre: <input type="text" id="nombre" name="nombre"></label></p>
+<p><label>Correo: <input type="email" id="correo" name="correo"></label></p>
+<p><label>Mensaje:<br><textarea id="mensaje" name="mensaje" rows="4"></textarea></label></p>
+<button type="submit">Enviar</button>
+</form>
+
+<p id="errores" aria-live="polite"></p>
+
+</section>
+
+
+<section id="lista">
+
+<h2>Mi lista de deseos mágicos</h2>
+
+<input type="text" id="nuevoItem" placeholder="Ej: Varita de saúco">
+<button type="button" id="agregar">Añadir</button>
+<ul id="items"></ul>
+
+</section>
+
+
+<section id="hechizos">
+
+<h2>Hechizos al azar</h2>
+
+<button type="button" id="recargar">Recargar</button>
+<p id="estado"></p>
+<ul id="listaHechizos"></ul>
+
+</section>
+
+
+<section id="datos">
+
+<h2>Datos curiosos</h2>
+
+<button type="button" id="muggles">Datos para Muggles</button>
+<p id="dato" aria-live="polite"></p>
+
+</section>
+
+
+<aside>
+
+<h3>Información adicional</h3>
+
+<p>
+El mundo mágico se extiende por numerosos países y culturas.
+Las escuelas, los organismos de gobierno, los comercios y las criaturas muestran
+que la magia forma parte de una sociedad mucho más amplia que la que rodea a Hogwarts.
+</p>
+
+</aside>
+
+<p>
+<a href="#escuelas">Volver a Escuelas mágicas</a>
+</p>
+
+<p>
+<a href="https://www.harrypotter.com/" target="_blank" rel="noopener noreferrer">
+Visitar el sitio oficial de Harry Potter
+</a>
+</p>
+
+</main>
+
+<footer>
+<p>Página educativa sobre el mundo mágico de Harry Potter.</p>
+</footer>
+
+<button type="button" id="arriba" hidden>↑ Volver arriba</button>
+
+<script src="scripts.js"></script>
+
+</body>
+</html>
